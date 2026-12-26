@@ -1,0 +1,11 @@
+/demo/
+/replay/
+/ky-output/
+/ky-groups.csv
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+.DS_Store
+Thumbs.db
+__pycache__/

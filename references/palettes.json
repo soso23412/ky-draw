@@ -1,0 +1,2516 @@
+[
+  {
+    "id": "01a",
+    "ref": 1,
+    "name": "导读题签",
+    "type": "accent",
+    "colors": [
+      "#DF5535",
+      "#FDE9DB"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "#FDE9DB",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": "#DF5535"
+    },
+    "meaning": "文字页，仅题签字与底纹装饰，非数据色。",
+    "charts": []
+  },
+  {
+    "id": "02a",
+    "ref": 2,
+    "name": "第7章页眉",
+    "type": "accent",
+    "colors": [
+      "#005C9C",
+      "#C7E7F1",
+      "#CBCCCB",
+      "#D6D8D6",
+      "#B4B5B4"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "#C7E7F1 / #CBCCCB",
+      "line": "#C7E7F1 / #CBCCCB",
+      "fill": "#D6D8D6 / #B4B5B4",
+      "background": "#FFFFFF",
+      "border": "#B4B5B4",
+      "highlight": "#005C9C"
+    },
+    "meaning": "装饰性题头、两组点线、柱、章节底纹，非数据色。",
+    "charts": []
+  },
+  {
+    "id": "03a",
+    "ref": 3,
+    "name": "PCoA 与边际箱线",
+    "type": "categorical",
+    "colors": [
+      "#98C1D0",
+      "#A68D70",
+      "#E48554"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "同色板",
+      "line": "深灰零点虚线、浅灰网格",
+      "fill": "边际箱体同组色",
+      "background": "#FFFFFF",
+      "border": "近黑",
+      "highlight": null
+    },
+    "meaning": "SCNC_A、SCNC_N、SCNC_Y。右侧实际图注为 PCoA，左侧为下一节 NMDS。",
+    "charts": [
+      "pcoa",
+      "box",
+      "scatter"
+    ]
+  },
+  {
+    "id": "04a",
+    "ref": 4,
+    "name": "生境 NMDS",
+    "type": "categorical",
+    "colors": [
+      "#E16F69",
+      "#90943B",
+      "#31AD7A",
+      "#329DCB",
+      "#9F6DA1"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "同色板",
+      "line": "同组色虚线",
+      "fill": null,
+      "background": "#FFFFFF",
+      "border": "深灰",
+      "highlight": "组名跟随椭圆"
+    },
+    "meaning": "Moss、Sediment、Soil、Tree hole、Water。点、椭圆和文字同组色。",
+    "charts": [
+      "nmds",
+      "scatter"
+    ]
+  },
+  {
+    "id": "05a",
+    "ref": 5,
+    "name": "PCA 双标图",
+    "type": "categorical",
+    "colors": [
+      "#98C1D0",
+      "#A68D70",
+      "#E48554"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "同色板",
+      "line": "灰色载荷箭头、黑色零点虚线",
+      "fill": null,
+      "background": "#FFFFFF",
+      "border": "深灰",
+      "highlight": "大圆点"
+    },
+    "meaning": "SCNC-A、SCNC-N、SCNC-Y。放大点同组色。",
+    "charts": [
+      "pca",
+      "scatter"
+    ]
+  },
+  {
+    "id": "06a",
+    "ref": 6,
+    "name": "生存阶梯线",
+    "type": "categorical",
+    "colors": [
+      "#B77AA7",
+      "#3F78B1"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "同组色删失十字",
+      "line": "同色板，中位生存参考线深灰",
+      "fill": "06b",
+      "background": "#FFFFFF",
+      "border": "深灰",
+      "highlight": "风险表组色"
+    },
+    "meaning": "Female、Male，取风险表前色线。置信带叠色不可反推原 alpha。",
+    "charts": [
+      "survival",
+      "line"
+    ]
+  },
+  {
+    "id": "06b",
+    "ref": 6,
+    "name": "生存置信带",
+    "type": "accent",
+    "colors": [
+      "#F1E5EC",
+      "#D9E4EF"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "06a",
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "深灰",
+      "highlight": "交叠 #CECFE1"
+    },
+    "meaning": "Female、Male。已混白的带内色，重叠区约 #CECFE1，勿二次混白。",
+    "charts": [
+      "survival"
+    ]
+  },
+  {
+    "id": "07a",
+    "ref": 7,
+    "name": "第8章页眉",
+    "type": "accent",
+    "colors": [
+      "#005C9C",
+      "#C7E7F1",
+      "#CBCCCB",
+      "#D6D8D6",
+      "#B4B5B4"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "#C7E7F1 / #CBCCCB",
+      "line": "#C7E7F1 / #CBCCCB",
+      "fill": "#D6D8D6 / #B4B5B4",
+      "background": "#FFFFFF",
+      "border": "#B4B5B4",
+      "highlight": "#005C9C"
+    },
+    "meaning": "装饰性题头、两组点线、柱、章节底纹，非数据色。",
+    "charts": []
+  },
+  {
+    "id": "08a",
+    "ref": 8,
+    "name": "双轴折线与误差",
+    "type": "categorical",
+    "colors": [
+      "#6889B9",
+      "#2E6F51",
+      "#E57638"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "菱形 #F8C66B",
+      "line": "前两色曲线，第三色区间与虚线",
+      "fill": "带约 #ADBFD8 / #90B09F",
+      "background": "白，负值区 #DDDDDC",
+      "border": "右轴 #E57638，其余深灰",
+      "highlight": "右轴与区间同橙"
+    },
+    "meaning": "GPPBGC、GPPFULL、右轴区间。双轴仅适用已知变换。",
+    "charts": [
+      "line",
+      "error"
+    ]
+  },
+  {
+    "id": "08b",
+    "ref": 8,
+    "name": "灰底散点局部",
+    "type": "categorical",
+    "colors": [
+      "#75C2C1",
+      "#F2B180",
+      "#A28AB5"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "同色板",
+      "line": "白色网格",
+      "fill": null,
+      "background": "#E2E1DD",
+      "border": null,
+      "highlight": null
+    },
+    "meaning": "顶端局部图，按左侧首次出现的点色排序，无完整图例。",
+    "charts": [
+      "scatter"
+    ]
+  },
+  {
+    "id": "09a",
+    "ref": 9,
+    "name": "分面散点",
+    "type": "categorical",
+    "colors": [
+      "#57B14B",
+      "#457FB5",
+      "#E26254"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "同色板",
+      "line": "白色网格",
+      "fill": "分面条同色板",
+      "background": "#E1E1DE",
+      "border": null,
+      "highlight": "首格横轴红字"
+    },
+    "meaning": "由左至右为 4、f、r。分面条与点同色。",
+    "charts": [
+      "scatter"
+    ]
+  },
+  {
+    "id": "09b",
+    "ref": 9,
+    "name": "分面表达矩阵",
+    "type": "diverging",
+    "colors": [
+      "#A05F5E",
+      "#C27976",
+      "#D18F8D",
+      "#DBA9A6",
+      "#DEC8C9",
+      "#BABAC9",
+      "#9698B8",
+      "#8081A3",
+      "#595A78"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "格子按色阶",
+      "background": "#FFFFFF",
+      "border": "深色细线、面板间白缝",
+      "highlight": "09c"
+    },
+    "meaning": "log(FPKM+1) 低到高，约在 4 附近由红转紫，非正负号。按图例低端、刻度附近和高端取样。",
+    "charts": [
+      "heatmap",
+      "annotated"
+    ]
+  },
+  {
+    "id": "09c",
+    "ref": 9,
+    "name": "样本与基因注释",
+    "type": "categorical",
+    "colors": [
+      "#6889B9",
+      "#7AC7DB",
+      "#85A997",
+      "#82A4B8"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "前两色顶条，后两色右条",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    },
+    "meaning": "顶条 Basal、Luminal，右条 Basal、Luminal。两对分别编码。",
+    "charts": [
+      "annotated"
+    ]
+  },
+  {
+    "id": "10a",
+    "ref": 10,
+    "name": "线段注释矩阵",
+    "type": "diverging",
+    "colors": [
+      "#61A1C9",
+      "#79ACCF",
+      "#95BBD7",
+      "#B2CDDE",
+      "#D0E1EA",
+      "#FFFFFE",
+      "#F7DDE1",
+      "#ECBAC7",
+      "#E29CB4",
+      "#DA81A2",
+      "#CC6491"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "圆角格按色阶",
+      "background": "#FFFFFF",
+      "border": "白缝",
+      "highlight": "10b"
+    },
+    "meaning": "Activation score 从负到正，中央取接近 0 的浅色。图例范围非严格对称，复用应按新数据指定中点。",
+    "charts": [
+      "annotated",
+      "heatmap",
+      "corr"
+    ]
+  },
+  {
+    "id": "10b",
+    "ref": 10,
+    "name": "嵌套分组线",
+    "type": "categorical",
+    "colors": [
+      "#98C1D0",
+      "#3272A1",
+      "#A3CE89",
+      "#439C46",
+      "#EA8D8E",
+      "#D52E31",
+      "#F2B174",
+      "#E57638",
+      "#B7A3C2"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "色板为一级短线，二级黑色分段",
+      "fill": null,
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    },
+    "meaning": "从左到右 TCM、TEM、Tint、Tprog、Ttex、MPEC、SLEC、Tint、Tprog，按面板而非仅按亚型区分。",
+    "charts": [
+      "annotated"
+    ]
+  },
+  {
+    "id": "11a",
+    "ref": 11,
+    "name": "色块注释矩阵",
+    "type": "diverging",
+    "colors": [
+      "#61A1C9",
+      "#7BADCF",
+      "#95BBD7",
+      "#B2CDDE",
+      "#D1E2EA",
+      "#FFFFFE",
+      "#F7DEE1",
+      "#ECB9C6",
+      "#E19BB3",
+      "#DA81A2",
+      "#CC6491"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "圆角格按色阶",
+      "background": "#FFFFFF",
+      "border": "白缝",
+      "highlight": "11b"
+    },
+    "meaning": "Activation score 从负到正，中央取接近 0 的浅色。图例范围非严格对称，复用应按新数据指定中点。",
+    "charts": [
+      "annotated",
+      "heatmap",
+      "corr"
+    ]
+  },
+  {
+    "id": "11b",
+    "ref": 11,
+    "name": "亚型色块",
+    "type": "categorical",
+    "colors": [
+      "#98C1D0",
+      "#3272A1",
+      "#A3CE89",
+      "#439C46"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "黑线",
+      "highlight": null
+    },
+    "meaning": "顶条 TCM/Ttex/Tprog 末组、TEM/MPEC、Tint 首组/SLEC、Tprog 首组/Tint 末组。实际顺序 1-2-3-4-1-2-3-4-1。",
+    "charts": [
+      "annotated"
+    ]
+  },
+  {
+    "id": "11c",
+    "ref": 11,
+    "name": "处理色块",
+    "type": "categorical",
+    "colors": [
+      "#EA8D8E",
+      "#F2B174",
+      "#E57638",
+      "#B7A3C2"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "黑线",
+      "highlight": null
+    },
+    "meaning": "底条 D30_Arm、D30_Cl13、D8_Arm、D8_Cl13。",
+    "charts": [
+      "annotated"
+    ]
+  },
+  {
+    "id": "12a",
+    "ref": 12,
+    "name": "组织部位",
+    "type": "categorical",
+    "colors": [
+      "#516656",
+      "#6E9480",
+      "#9DC0B1",
+      "#D4BBBD",
+      "#B28B94",
+      "#8E696D",
+      "#44506E",
+      "#737C9E",
+      "#B2BBD0",
+      "#B7BED6"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "Tissue site 行",
+      "background": "#FFFFFF",
+      "border": "深色细线",
+      "highlight": null
+    },
+    "meaning": "Renal pelvis、Ureter、Bone、RetroPeritoneum、Lung、Adrenal gland、Peritoneum、Lymph node、Liver、Mediastinum。末两色接近。",
+    "charts": [
+      "annotated",
+      "heatmap"
+    ]
+  },
+  {
+    "id": "12b",
+    "ref": 12,
+    "name": "性别注释",
+    "type": "categorical",
+    "colors": [
+      "#D993B4",
+      "#B7BED6"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "深色细线",
+      "highlight": null
+    },
+    "meaning": "Sex 行 M、F。",
+    "charts": [
+      "annotated"
+    ]
+  },
+  {
+    "id": "12c",
+    "ref": 12,
+    "name": "病史注释",
+    "type": "categorical",
+    "colors": [
+      "#FFFFFE",
+      "#606160"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "深色细线",
+      "highlight": null
+    },
+    "meaning": "N、Y。UCB 与吸烟史图例顺序相反，编码相同。白色也是类别。",
+    "charts": [
+      "annotated"
+    ]
+  },
+  {
+    "id": "12d",
+    "ref": 12,
+    "name": "病灶注释",
+    "type": "categorical",
+    "colors": [
+      "#AEAFAE",
+      "#606160",
+      "#FFFFFE"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "深色细线",
+      "highlight": null
+    },
+    "meaning": "Primary、Metastatic、Local recurrence。白色也是类别。",
+    "charts": [
+      "annotated"
+    ]
+  },
+  {
+    "id": "12e",
+    "ref": 12,
+    "name": "测序方式注释",
+    "type": "categorical",
+    "colors": [
+      "#72ADB3",
+      "#C6D1CC",
+      "#B7BED6"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "深色细线",
+      "highlight": null
+    },
+    "meaning": "WES、Both、RNA-seq。",
+    "charts": [
+      "annotated"
+    ]
+  },
+  {
+    "id": "13a",
+    "ref": 13,
+    "name": "第9章页眉",
+    "type": "accent",
+    "colors": [
+      "#005C9C",
+      "#C7E7F1",
+      "#CBCCCB",
+      "#D6D8D6",
+      "#B4B5B4"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "#C7E7F1 / #CBCCCB",
+      "line": "#C7E7F1 / #CBCCCB",
+      "fill": "#D6D8D6 / #B4B5B4",
+      "background": "#FFFFFF",
+      "border": "#B4B5B4",
+      "highlight": "#005C9C"
+    },
+    "meaning": "装饰性题头、两组点线、柱、章节底纹，非数据色。",
+    "charts": []
+  },
+  {
+    "id": "14a",
+    "ref": 14,
+    "name": "论文排名变化",
+    "type": "categorical",
+    "colors": [
+      "#FDB462",
+      "#228B22",
+      "#1F78B4",
+      "#4876FF",
+      "#E31A1C",
+      "#8B658B",
+      "#00BFFF"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "同色板",
+      "line": "按实体同色",
+      "fill": "同色实心圆",
+      "background": "#FFFFFF",
+      "border": "黑色圆框",
+      "highlight": "末端名称同组色"
+    },
+    "meaning": "按右侧名称从上到下 ORACLE、Li JAMA Oncol、Li Sci Rep、Wang、Jin、Song、Zhao。",
+    "charts": [
+      "bump",
+      "line"
+    ]
+  },
+  {
+    "id": "15a",
+    "ref": 15,
+    "name": "企鹅标签与描线",
+    "type": "categorical",
+    "colors": [
+      "#E89648",
+      "#6FA5AC",
+      "#6584B5"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "15b",
+      "line": "15a",
+      "fill": "15c",
+      "background": "#FFFFFF",
+      "border": "轴近黑",
+      "highlight": "白色圆心、分组色描边"
+    },
+    "meaning": "Adelie、Chinstrap、Gentoo。按图中标签次序，浅色为白底合成后所见，alpha 未知。",
+    "charts": [
+      "scatter",
+      "bubble",
+      "histogram",
+      "box",
+      "density"
+    ]
+  },
+  {
+    "id": "15b",
+    "ref": 15,
+    "name": "企鹅半透点外观",
+    "type": "accent",
+    "colors": [
+      "#F6D8B3",
+      "#C8DFDD",
+      "#C5D0DF"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "15b",
+      "line": "15a",
+      "fill": "15c",
+      "background": "#FFFFFF",
+      "border": "轴近黑",
+      "highlight": "白色圆心、分组色描边"
+    },
+    "meaning": "Adelie、Chinstrap、Gentoo。按图中标签次序，浅色为白底合成后所见，alpha 未知。",
+    "charts": [
+      "scatter",
+      "bubble",
+      "histogram",
+      "box",
+      "density"
+    ]
+  },
+  {
+    "id": "15c",
+    "ref": 15,
+    "name": "企鹅边际填充",
+    "type": "accent",
+    "colors": [
+      "#F0C38D",
+      "#A9CBCC",
+      "#A5B7D0"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "15b",
+      "line": "15a",
+      "fill": "15c",
+      "background": "#FFFFFF",
+      "border": "轴近黑",
+      "highlight": "白色圆心、分组色描边"
+    },
+    "meaning": "Adelie、Chinstrap、Gentoo。按图中标签次序，浅色为白底合成后所见，alpha 未知。",
+    "charts": [
+      "scatter",
+      "bubble",
+      "histogram",
+      "box",
+      "density"
+    ]
+  },
+  {
+    "id": "16a",
+    "ref": 16,
+    "name": "相关棒棒糖",
+    "type": "continuous",
+    "colors": [
+      "#A73930",
+      "#BC5830",
+      "#CC712F",
+      "#D88736",
+      "#DE9C39",
+      "#E3AE3C",
+      "#928B3B",
+      "#5F723B",
+      "#91A584",
+      "#A6BCB8",
+      "#86A1AC",
+      "#677592",
+      "#484D79"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "同色阶",
+      "line": "黑色杆、灰色虚线网格",
+      "fill": null,
+      "background": "#FFFFFF",
+      "border": "近黑",
+      "highlight": "部分 p 值文字 #D92E33，原图阈值不可移用"
+    },
+    "meaning": "按 p 从低到高取色条等距锚点。点大小表示 |cor|，正负由位置表示。",
+    "charts": [
+      "lollipop"
+    ]
+  },
+  {
+    "id": "17a",
+    "ref": 17,
+    "name": "三元气泡",
+    "type": "categorical",
+    "colors": [
+      "#CB4A4F",
+      "#539553",
+      "#4F83A3",
+      "#EFB37E",
+      "#8F768F",
+      "#627EB1",
+      "#3FBDDE",
+      "#BF8DB3",
+      "#92918E",
+      "#C9C5C2"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "同色板，后两色为灰",
+      "line": "CK 橙约 #B95B31、NPK 近黑、NPKM 蓝约 #2C6894",
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "同三轴",
+      "highlight": "彩色与灰色分离"
+    },
+    "meaning": "图例逐列向下 Klebsiella、Pseudomonas、Enterobacteriaceae_unclassified、Rosenbergiella、Oxalobacteraceae_unclassified、Sphingobacterium、Lactococcus、Erwinia、Others、NotSig。",
+    "charts": [
+      "ternary",
+      "bubble"
+    ]
+  },
+  {
+    "id": "18a",
+    "ref": 18,
+    "name": "风险金字塔",
+    "type": "categorical",
+    "colors": [
+      "#516656",
+      "#6E9480",
+      "#9DC0B1",
+      "#D4BBBD",
+      "#B28B94",
+      "#8E696D",
+      "#44506E",
+      "#737C9E"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "白色零点虚线",
+      "fill": "按图例，左右同序",
+      "background": "#FFFFFF",
+      "border": "白色分隔",
+      "highlight": null
+    },
+    "meaning": "Alcohol use、Behavioral risks、Drug use、High body-mass index、High fasting plasma glucose、Metabolic risks、Smoking、Tobacco。",
+    "charts": [
+      "pyramid",
+      "stacked"
+    ]
+  },
+  {
+    "id": "19a",
+    "ref": 19,
+    "name": "丰度冲积节点",
+    "type": "categorical",
+    "colors": [
+      "#FFFFFE",
+      "#6889B9",
+      "#CD823E",
+      "#789C84",
+      "#D993B4"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "流带见 19b",
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "节点黑边",
+      "highlight": null
+    },
+    "meaning": "others、neg-bac、pos-bac、neg-arch、pos-arch，白色专门表示 others。",
+    "charts": [
+      "alluvial",
+      "stacked",
+      "sankey"
+    ]
+  },
+  {
+    "id": "19b",
+    "ref": 19,
+    "name": "丰度冲积流带",
+    "type": "accent",
+    "colors": [
+      "#FFFFFE",
+      "#B4C5DB",
+      "#E7C1A1",
+      "#BCCEC1",
+      "#EDCADA"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "节点黑边",
+      "highlight": null
+    },
+    "meaning": "与 19a 同序，已混白的流带外观。",
+    "charts": [
+      "alluvial",
+      "sankey"
+    ]
+  },
+  {
+    "id": "20a",
+    "ref": 20,
+    "name": "聚类堆积",
+    "type": "categorical",
+    "colors": [
+      "#2C211B",
+      "#65482A",
+      "#B18249",
+      "#D5A769",
+      "#E2C89F",
+      "#A1C6CE",
+      "#5C9CC4",
+      "#427095",
+      "#31537B",
+      "#2F3A69",
+      "#444B8D",
+      "#59639E"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "20b",
+      "line": "黑色聚类树",
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "水平白缝",
+      "highlight": null
+    },
+    "meaning": "Acidobacteria、Actinobacteria、Alphaproteobacteria、Bacteroidetes、Betaproteobacteria、Deltaproteobacteria、Firmicutes、Gammaproteobacteria、Nitrospirae、Other、Planctomycetes、Verrucomicrobia。",
+    "charts": [
+      "stacked"
+    ]
+  },
+  {
+    "id": "20b",
+    "ref": 20,
+    "name": "聚类树末梢",
+    "type": "categorical",
+    "colors": [
+      "#6889B9",
+      "#299A83"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "同色板",
+      "line": "黑色聚类树",
+      "fill": null,
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": "样本标签同节点色"
+    },
+    "meaning": "Perithecium 圆点、Straw 三角。",
+    "charts": [
+      "stacked",
+      "annotated"
+    ]
+  },
+  {
+    "id": "21a",
+    "ref": 21,
+    "name": "柱上观测点",
+    "type": "categorical",
+    "colors": [
+      "#6889B9",
+      "#789C84",
+      "#D993B4"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "同色板",
+      "line": "误差及括号黑色",
+      "fill": "21b",
+      "background": "#FFFFFF",
+      "border": "黑色",
+      "highlight": "原图星号不可移用"
+    },
+    "meaning": "NaCl、FTY720 from day 1、FTY720 from day 6，原始点与图例取色。",
+    "charts": [
+      "bar",
+      "scatter",
+      "error"
+    ]
+  },
+  {
+    "id": "21b",
+    "ref": 21,
+    "name": "叠点柱浅填充",
+    "type": "accent",
+    "colors": [
+      "#B4C3DB",
+      "#BCCEC1",
+      "#EDC9DA"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "21a",
+      "line": "黑色误差",
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "黑色",
+      "highlight": null
+    },
+    "meaning": "同 21a 次序，柱内已合成色。",
+    "charts": [
+      "bar"
+    ]
+  },
+  {
+    "id": "22a",
+    "ref": 22,
+    "name": "环形柱比较",
+    "type": "categorical",
+    "colors": [
+      "#6584B5",
+      "#887891",
+      "#749982"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "黑色端点",
+      "line": "灰色虚线圆环",
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "白缝",
+      "highlight": "图例文字同组色"
+    },
+    "meaning": "比较依次为 MGT#1、MGT#4、PNGT#3 的高低两组。",
+    "charts": [
+      "radial_bar",
+      "bar"
+    ]
+  },
+  {
+    "id": "23a",
+    "ref": 23,
+    "name": "南丁格尔扇区",
+    "type": "categorical",
+    "colors": [
+      "#C6CDF4",
+      "#E6A0C4",
+      "#81A88D"
+    ],
+    "source": "code",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "图中深灰（视觉）",
+      "highlight": "图例文字 black"
+    },
+    "meaning": "截图 scale_fill_manual 的 values 原序。All other deaths、Respiratory diseases、Heart disease。只填色为显式 HEX，代码片段未写透明度。",
+    "charts": [
+      "rose",
+      "radial_bar",
+      "stacked"
+    ]
+  },
+  {
+    "id": "24a",
+    "ref": 24,
+    "name": "分面堆积面积",
+    "type": "categorical",
+    "colors": [
+      "#A73930",
+      "#C15F30",
+      "#D17F34",
+      "#DE9D39",
+      "#CEA839",
+      "#67733B",
+      "#92A888",
+      "#9BB2B4",
+      "#6F879C",
+      "#484D7A"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "黑色底轴与左轴，面板白缝",
+      "highlight": null
+    },
+    "meaning": "Bangladesh、China、Egypt、India、Indonesia、Japan、Norway、Philippines、South Korea、Vietnam。",
+    "charts": [
+      "area",
+      "stacked"
+    ]
+  },
+  {
+    "id": "25a",
+    "ref": 25,
+    "name": "实体与基准线",
+    "type": "categorical",
+    "colors": [
+      "#D92E2B",
+      "#37629F"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "同色板，背景线 #CBCBC8",
+      "fill": "25b",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": "彩线置于灰线前"
+    },
+    "meaning": "Entity、World。基准曲线与灰色背景线含义有别。",
+    "charts": [
+      "line",
+      "area"
+    ]
+  },
+  {
+    "id": "25b",
+    "ref": 25,
+    "name": "正负差值带",
+    "type": "accent",
+    "colors": [
+      "#EF9B9A",
+      "#9CCCC1"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "25a",
+      "fill": "正负差值带按次序",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    },
+    "meaning": "实体高于世界均值、低于世界均值。白底合成色，图中不含置信区间。",
+    "charts": [
+      "area",
+      "line"
+    ]
+  },
+  {
+    "id": "26a",
+    "ref": 26,
+    "name": "配对箱线时间点",
+    "type": "categorical",
+    "colors": [
+      "#DB4D43",
+      "#4FB6C3",
+      "#299A81"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "同色板",
+      "line": "个体线 #BCBDBB，拟合黑虚线",
+      "fill": "白色箱体",
+      "background": "#FFFFFF",
+      "border": "黑色点边与箱体",
+      "highlight": "原图括号和拟合公式仅示意"
+    },
+    "meaning": "1957、2002、2007。取较饱和点心，透明度有视觉差异，未提供数值。",
+    "charts": [
+      "box",
+      "line"
+    ]
+  },
+  {
+    "id": "27a",
+    "ref": 27,
+    "name": "分面小提琴内箱",
+    "type": "categorical",
+    "colors": [
+      "#DB4D43",
+      "#41547B",
+      "#EB907A",
+      "#4FB6C3",
+      "#86C9B4",
+      "#299A81",
+      "#7985A0"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "半透深灰",
+      "line": "近黑中位线",
+      "fill": "内箱同色板，外层 27b",
+      "background": "#FFFFFF",
+      "border": "#2D2E2D",
+      "highlight": "灰条 #BCBDBB，括号近黑"
+    },
+    "meaning": "按分面自左至右 D1、D3、D6、Non fungicide、Fungicide、Multi species、Mono species。取内箱饱和色。",
+    "charts": [
+      "violin",
+      "box",
+      "raincloud"
+    ]
+  },
+  {
+    "id": "27b",
+    "ref": 27,
+    "name": "分面小提琴外层",
+    "type": "accent",
+    "colors": [
+      "#EC968F",
+      "#8D98AF",
+      "#F3BDB0",
+      "#9AD4DB",
+      "#B7DED1",
+      "#88C3B2",
+      "#AFB6C5"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "半透深灰",
+      "line": "近黑中位线",
+      "fill": "外层同色板，内箱 27a",
+      "background": "#FFFFFF",
+      "border": "#2D2E2D",
+      "highlight": "灰条 #BCBDBB"
+    },
+    "meaning": "同 27a 次序，浅填充为已混白的外观。",
+    "charts": [
+      "violin",
+      "raincloud"
+    ]
+  },
+  {
+    "id": "28a",
+    "ref": 28,
+    "name": "基础桑基左列",
+    "type": "categorical",
+    "colors": [
+      "#CB7B34",
+      "#BE8136",
+      "#2FA1CB",
+      "#31B3A4",
+      "#789E41",
+      "#40AB48",
+      "#31A8BF",
+      "#30AE81",
+      "#E16F69",
+      "#62A443",
+      "#9C8F39",
+      "#8C963C",
+      "#38AD6D",
+      "#38AB56",
+      "#30B091",
+      "#AE8937",
+      "#D67453",
+      "#31AFB4"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "浅流带见 28d",
+      "fill": "同色板，右列 28b",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    },
+    "meaning": "自上而下 IT、L4 IT、VIP、PVALB、L6 CT、LAMP5、SST、Oligodendrocyte、Astrocyte、L6b、L5/6 IT Car3、L5/6 NP、OPC、Microglia、PAX6、L5 ET、Endothelial、Pericyte。底部极细色块置信度较低。",
+    "charts": [
+      "sankey"
+    ]
+  },
+  {
+    "id": "28b",
+    "ref": 28,
+    "name": "基础桑基右列",
+    "type": "categorical",
+    "colors": [
+      "#9D6EA2",
+      "#8679AB",
+      "#3896C6",
+      "#4F8ABC",
+      "#E36395",
+      "#7482B3",
+      "#BB679B",
+      "#E16F69",
+      "#AC6A9E",
+      "#9174A6",
+      "#CF649A",
+      "#38AB56",
+      "#30AE81",
+      "#E3687F"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "流带继承左列 28a 的分组",
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    },
+    "meaning": "自上而下 Upper-layer intratelencephalic、Deep-layer intratelencephalic、CGE interneuron、MGE interneuron、Miscellaneous、Deep-layer corticothalamic and 6b、Committed oligodendrocyte precursor、Astrocyte、LAMP5-LHX6 and Chandelier、Deep-layer near-projecting、Oligodendrocyte precursor、Microglia、Oligodendrocyte、Vascular。",
+    "charts": [
+      "sankey"
+    ]
+  },
+  {
+    "id": "28c",
+    "ref": 28,
+    "name": "渐变桑基节点",
+    "type": "categorical",
+    "colors": [
+      "#3FAF73",
+      "#A397BD",
+      "#5081B5",
+      "#E8AF87",
+      "#AFB0AE",
+      "#E9D964"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "流带 28e 至 28i",
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "黑色",
+      "highlight": null
+    },
+    "meaning": "起点 Intertidal zone，右侧依次 Marine、Freshwater、Soil、RefSeq、Human。",
+    "charts": [
+      "sankey"
+    ]
+  },
+  {
+    "id": "28d",
+    "ref": 28,
+    "name": "基础桑基流带",
+    "type": "accent",
+    "colors": [
+      "#EFD3B2",
+      "#EBD5B2",
+      "#B0DDE4",
+      "#B0DBD4",
+      "#D2DDB2",
+      "#B6D9AF",
+      "#B1DCDF",
+      "#B2DACA",
+      "#F7D0C9",
+      "#C8E1B3",
+      "#E0DAB2",
+      "#DADCB2",
+      "#B2D9C5",
+      "#B1D8BD",
+      "#B2DBCE",
+      "#E7DBB7",
+      "#F8E2D8",
+      "#C8E7E5"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    },
+    "meaning": "28a 各条左端的浅色合成外观，次序同 28a。末三条太窄，可能含边缘混白，低置信。",
+    "charts": [
+      "sankey"
+    ]
+  },
+  {
+    "id": "28e",
+    "ref": 28,
+    "name": "Marine 流带",
+    "type": "continuous",
+    "colors": [
+      "#DDEFE5",
+      "#DDE7EF",
+      "#DAD1DF"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "沿流向渐变，节点见 28c",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    },
+    "meaning": "Intertidal zone 至 Marine，沿流带取左、中、右三个浅色锚点，已混白。",
+    "charts": [
+      "sankey"
+    ]
+  },
+  {
+    "id": "28f",
+    "ref": 28,
+    "name": "Freshwater 流带",
+    "type": "continuous",
+    "colors": [
+      "#DAEEE4",
+      "#C6E2E8",
+      "#AFCADF"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "沿流向渐变，节点见 28c",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    },
+    "meaning": "Intertidal zone 至 Freshwater，沿流带取左、中、右三个浅色锚点，已混白。",
+    "charts": [
+      "sankey"
+    ]
+  },
+  {
+    "id": "28g",
+    "ref": 28,
+    "name": "Soil 流带",
+    "type": "continuous",
+    "colors": [
+      "#DFF0E4",
+      "#EBECDA",
+      "#F6DCC8"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "沿流向渐变，节点见 28c",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    },
+    "meaning": "Intertidal zone 至 Soil，沿流带取左、中、右三个浅色锚点，已混白。",
+    "charts": [
+      "sankey"
+    ]
+  },
+  {
+    "id": "28h",
+    "ref": 28,
+    "name": "RefSeq 流带",
+    "type": "continuous",
+    "colors": [
+      "#DCEEE3",
+      "#C8E2D3",
+      "#B1B6B3"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "沿流向渐变，节点见 28c",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    },
+    "meaning": "Intertidal zone 至 RefSeq，沿流带取左、中、右三个浅色锚点，已混白。",
+    "charts": [
+      "sankey"
+    ]
+  },
+  {
+    "id": "28i",
+    "ref": 28,
+    "name": "Human 流带",
+    "type": "continuous",
+    "colors": [
+      "#DFF0E1",
+      "#E9F0D0",
+      "#F3EEB7"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "沿流向渐变，节点见 28c",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    },
+    "meaning": "Intertidal zone 至 Human，沿流带取左、中、右三个浅色锚点，已混白。",
+    "charts": [
+      "sankey"
+    ]
+  },
+  {
+    "id": "29a",
+    "ref": 29,
+    "name": "相关气泡矩阵",
+    "type": "diverging",
+    "colors": [
+      "#302036",
+      "#66326F",
+      "#856894",
+      "#AB94B7",
+      "#D6C3D4",
+      "#FFFFFC",
+      "#CBE2C3",
+      "#92CA97",
+      "#5AA064",
+      "#386D3E",
+      "#1C3A25"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "同色阶",
+      "line": null,
+      "fill": "同色阶",
+      "background": "#FFFFFF",
+      "border": "黑色矩阵细线",
+      "highlight": "白色星号，只能依据已验证结果添加"
+    },
+    "meaning": "Spearman 由低到高，原图近白色在负值一侧，零刻度偏绿。复用相关图建议以 0 为浅色中点并报告调整。大小为 −log10(p)。",
+    "charts": [
+      "corr",
+      "bubble",
+      "heatmap"
+    ]
+  },
+  {
+    "id": "30a",
+    "ref": 30,
+    "name": "矩形树状图",
+    "type": "categorical",
+    "colors": [
+      "#B05B61",
+      "#41709E",
+      "#D7A554",
+      "#52A198",
+      "#979898"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "深色细线",
+      "highlight": "大类名称浅色叠字，子类近黑"
+    },
+    "meaning": "Diverse、Membrane disrupting、Nucleic acid degrading、Nucleotide modifying、Unknown。",
+    "charts": [
+      "treemap"
+    ]
+  },
+  {
+    "id": "31a",
+    "ref": 31,
+    "name": "圆内 Voronoi",
+    "type": "categorical",
+    "colors": [
+      "#FAD578",
+      "#86A5C9",
+      "#989EA1",
+      "#CFB397",
+      "#EB8D76",
+      "#D5E3B0",
+      "#5D93BE",
+      "#E87E6E",
+      "#708962",
+      "#8BD2E8",
+      "#514350",
+      "#526F69",
+      "#C55659",
+      "#966057",
+      "#62A9A0"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "白缝",
+      "highlight": "百分比黑字"
+    },
+    "meaning": "Burkholderiales、Rhizobiales、Pseudomonadales、Micrococcales、Tistrellales、Sphingomonadales、Gemmatimonadales、Solirubrobacterales、Propionibacteriales、Bacillales、Xanthomonadales、Streptomycetales、Gaiellales、Flavobacteriales、Others。",
+    "charts": [
+      "voronoi"
+    ]
+  },
+  {
+    "id": "32a",
+    "ref": 32,
+    "name": "基因集马赛克",
+    "type": "categorical",
+    "colors": [
+      "#DB4D43",
+      "#4FB6C3",
+      "#299A81",
+      "#41547B"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "白缝，左下黑轴",
+      "highlight": null
+    },
+    "meaning": "Core、Softcore、Dispensable、Private。",
+    "charts": [
+      "mosaic",
+      "stacked",
+      "bar"
+    ]
+  },
+  {
+    "id": "33a",
+    "ref": 33,
+    "name": "旭日内环",
+    "type": "categorical",
+    "colors": [
+      "#D9302F",
+      "#5377A2",
+      "#30937E"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "白色环间隙",
+      "highlight": "数量黑字，中心装饰未编码"
+    },
+    "meaning": "自 12 点顺时针 Core、Softcore、Dispensable。",
+    "charts": [
+      "sunburst"
+    ]
+  },
+  {
+    "id": "33b",
+    "ref": 33,
+    "name": "旭日外环",
+    "type": "accent",
+    "colors": [
+      "#E26264",
+      "#89A4BF",
+      "#60B7A4"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "同色板",
+      "background": "#FFFFFF",
+      "border": "白色环间隙",
+      "highlight": null
+    },
+    "meaning": "按父类 Core、Softcore、Dispensable，子块沿用同一父类的浅色。",
+    "charts": [
+      "sunburst"
+    ]
+  },
+  {
+    "id": "34a",
+    "ref": 34,
+    "name": "第10章页眉",
+    "type": "accent",
+    "colors": [
+      "#005C9C",
+      "#C7E7F1",
+      "#CBCCCB",
+      "#D6D8D6",
+      "#B4B5B4"
+    ],
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "#C7E7F1 / #CBCCCB",
+      "line": "#C7E7F1 / #CBCCCB",
+      "fill": "#D6D8D6 / #B4B5B4",
+      "background": "#FFFFFF",
+      "border": "#B4B5B4",
+      "highlight": "#005C9C"
+    },
+    "meaning": "装饰性题头、两组点线、柱、章节底纹，非数据色。",
+    "charts": []
+  },
+  {
+    "id": "35a",
+    "ref": 35,
+    "name": "通路与误差点",
+    "type": "categorical",
+    "colors": [
+      "#447FDD",
+      "#EB7D3C",
+      "#924099",
+      "#EABE9A",
+      "#1BBD1B"
+    ],
+    "charts": [
+      "error",
+      "box",
+      "scatter"
+    ],
+    "meaning": "cAMP-PKA、RAS-MAPK、EGFR-PKC、PI3K-Akt-mTOR、Ca2+ signalling，另有两列浅灰空心点。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "按通路实心，参照组空心",
+      "line": "#000000 均值短横和带帽误差棒",
+      "fill": "同点，参照组白底",
+      "background": "#FFFFFF",
+      "border": "#898989 参照组",
+      "highlight": "显著性黑色横线，须有检验"
+    }
+  },
+  {
+    "id": "36a",
+    "ref": 36,
+    "name": "误差点图前处理",
+    "type": "categorical",
+    "colors": [
+      "#447FDD",
+      "#EB7D3C",
+      "#924099",
+      "#EABE9A",
+      "#1BBD1B"
+    ],
+    "charts": [
+      "error"
+    ],
+    "meaning": "图36只有统计与绘图开头。颜色关联成图35，非36代码提取。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "沿用35",
+      "line": "#000000",
+      "fill": "沿用35",
+      "background": "#FFFFFF",
+      "border": "#898989",
+      "highlight": null
+    },
+    "sample_ref": 35
+  },
+  {
+    "id": "37a",
+    "ref": 37,
+    "name": "效应方向",
+    "type": "accent",
+    "colors": [
+      "#0073C2",
+      "#EE0000",
+      "#F2F2F2"
+    ],
+    "charts": [
+      "volcano",
+      "multi_volcano"
+    ],
+    "meaning": "Down_Highly、UP_Highly、竖向背景，前两色指方向，图38没有给出这些点色代码。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "#0073C2 下调 / #EE0000 上调",
+      "line": "#000000 标引线",
+      "fill": "中带见38a",
+      "background": "#FFFFFF / #F2F2F2 分组块",
+      "border": "#000000",
+      "highlight": "#EE0000 / #0073C2"
+    }
+  },
+  {
+    "id": "38a",
+    "ref": 38,
+    "name": "原文十八组",
+    "type": "categorical",
+    "colors": [
+      "#3B9AB2",
+      "#78B7C5",
+      "#EBCC2A",
+      "#E1AF00",
+      "#F21A00",
+      "#C51B7D",
+      "#7F3B0899",
+      "#FEC44F",
+      "#FDB863",
+      "#B2ABD2",
+      "#FEE0B6",
+      "#ABDDA4",
+      "#66C2A5",
+      "#FC8D62",
+      "#8DA0CB",
+      "#E78AC3",
+      "#A6D854",
+      "#FFD92F"
+    ],
+    "charts": [
+      "multi_volcano",
+      "bar",
+      "scatter",
+      "raincloud",
+      "line"
+    ],
+    "meaning": "C1 至 C18 依次映射。第7色 RGBA 的 99 为 153/255，白底约 #B2896B，原图灰底实测 #AD8465。其余色无显式 alpha。",
+    "source": "code",
+    "alpha": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0.6,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "roles": {
+      "point": "成图37另取",
+      "line": "#000000",
+      "fill": "按 C1–C18 顺序",
+      "background": "#FFFFFF，grey95 分组块",
+      "border": "#000000",
+      "highlight": null
+    }
+  },
+  {
+    "id": "38b",
+    "ref": 38,
+    "name": "纵向灰块与中带边线",
+    "type": "accent",
+    "colors": [
+      "#F2F2F2",
+      "#000000"
+    ],
+    "charts": [
+      "multi_volcano"
+    ],
+    "meaning": "grey95 和 black 转 HEX。竖框无边，中带线宽 0.2。",
+    "source": "code",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "#F2F2F2",
+      "background": "#FFFFFF",
+      "border": "#000000",
+      "highlight": null
+    }
+  },
+  {
+    "id": "39a",
+    "ref": 39,
+    "name": "染色体交替色",
+    "type": "categorical",
+    "colors": [
+      "#B395BD",
+      "#EA8379",
+      "#7DAEE0"
+    ],
+    "charts": [
+      "manhattan"
+    ],
+    "meaning": "染色体1起紫、红、蓝轮换。标注峰与阈值仅在有依据时添加。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "循环三色",
+      "line": "#000000 峰引线",
+      "fill": null,
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": "#FF0000 / #0000FF"
+    }
+  },
+  {
+    "id": "39b",
+    "ref": 39,
+    "name": "关联阈值",
+    "type": "accent",
+    "colors": [
+      "#FF0000",
+      "#0000FF"
+    ],
+    "charts": [
+      "manhattan"
+    ],
+    "meaning": "上、下两条水平参考线。蓝线受边缘混色影响。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "红、蓝",
+      "fill": null,
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": "同线"
+    }
+  },
+  {
+    "id": "40a",
+    "ref": 40,
+    "name": "个体响应区间",
+    "type": "categorical",
+    "colors": [
+      "#318F49",
+      "#82C45F",
+      "#B7E4F9",
+      "#87CEEB",
+      "#BEBEBE"
+    ],
+    "charts": [
+      "swimmer"
+    ],
+    "meaning": "CR、PR、SD、Tumour shrinkage、PD。绿斜纹为 NE (post RT)，浅蓝斜纹为 POST-EoT。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "#000000 事件形状",
+      "line": "#CCCCCC 竖网格",
+      "fill": "按状态",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": "#000000 空心符号与叉"
+    }
+  },
+  {
+    "id": "41a",
+    "ref": 41,
+    "name": "重要度条形",
+    "type": "categorical",
+    "colors": [
+      "#A6CEE3",
+      "#438EC0",
+      "#C3AAD2"
+    ],
+    "charts": [
+      "bar",
+      "area"
+    ],
+    "meaning": "Actinobacteriota、Firmicutes、Protebacteria（原图拼写）",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "#000000",
+      "fill": "按菌门",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    }
+  },
+  {
+    "id": "41b",
+    "ref": 41,
+    "name": "分行面积",
+    "type": "categorical",
+    "colors": [
+      "#A6CEE3",
+      "#438EC0",
+      "#63A8A0",
+      "#98D277",
+      "#3BA432",
+      "#B89B74",
+      "#F16667",
+      "#E62F27",
+      "#F9A963",
+      "#FE982C",
+      "#ED8F47",
+      "#C3AAD2",
+      "#7D54A5",
+      "#B9A499",
+      "#EAD27A",
+      "#B15928"
+    ],
+    "charts": [
+      "area",
+      "line"
+    ],
+    "meaning": "右图从上至下16条曲线，细窄的第8条红色近似。不能当作重要度对应类别。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "#000000 轮廓与分段",
+      "fill": "各行曲线至基线",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    }
+  },
+  {
+    "id": "42a",
+    "ref": 42,
+    "name": "集合交集成图",
+    "type": "accent",
+    "colors": [
+      "#2A83A2",
+      "#FD6467",
+      "#3B7960"
+    ],
+    "charts": [
+      "upset"
+    ],
+    "meaning": "交集主柱、集合总数横条、所有集合共有。42像素与43源码相符。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "#3B3B3B 入集 / #E9E9E9 未入集",
+      "line": "#3B3B3B 连接",
+      "fill": "#2A83A2 主柱 / #FD6467 横条",
+      "background": "#FFFFFF / #F7F7F7 隔行",
+      "border": null,
+      "highlight": "#3B7960 全交集"
+    }
+  },
+  {
+    "id": "43a",
+    "ref": 43,
+    "name": "集合交集源码",
+    "type": "accent",
+    "colors": [
+      "#2A83A2",
+      "#FD6467",
+      "#3B7960"
+    ],
+    "charts": [
+      "upset"
+    ],
+    "meaning": "交集主柱、集合总数横条、所有集合共有。42像素与43源码相符。",
+    "source": "code",
+    "alpha": null,
+    "roles": {
+      "point": "#3B3B3B 入集 / #E9E9E9 未入集",
+      "line": "#3B3B3B 连接",
+      "fill": "#2A83A2 主柱 / #FD6467 横条",
+      "background": "#FFFFFF / #F7F7F7 隔行",
+      "border": null,
+      "highlight": "#3B7960 全交集"
+    },
+    "role_note": "黑灰辅助元素取自42，三个主色来自43代码。"
+  },
+  {
+    "id": "44a",
+    "ref": 44,
+    "name": "处理时间分组",
+    "type": "categorical",
+    "colors": [
+      "#56B4E9",
+      "#009E73",
+      "#F0E442",
+      "#0072B2"
+    ],
+    "charts": [
+      "bar",
+      "error",
+      "stacked"
+    ],
+    "meaning": "Moc、06h、12h、24h。九面板共用图例。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "#000000 误差棒",
+      "fill": "按时间",
+      "background": "#FFFFFF",
+      "border": "#000000 面板",
+      "highlight": "#000000 字母标记"
+    }
+  },
+  {
+    "id": "45a",
+    "ref": 45,
+    "name": "融合连线",
+    "type": "categorical",
+    "colors": [
+      "#276E5C",
+      "#923E43"
+    ],
+    "charts": [
+      "circos"
+    ],
+    "meaning": "绿弦、红弦。JPEG 细线内部高饱和区域统计估计，原图未给分组语义。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "绿、红及黑色引线",
+      "fill": "染色体黑白灰带",
+      "background": "#FFFFFF",
+      "border": "#000000",
+      "highlight": null
+    }
+  },
+  {
+    "id": "46a",
+    "ref": 46,
+    "name": "环形表达量",
+    "type": "diverging",
+    "colors": [
+      "#2F1F34",
+      "#64446C",
+      "#91769E",
+      "#A292A6",
+      "#ADAEAE",
+      "#94B197",
+      "#76B47F",
+      "#528055",
+      "#22432A"
+    ],
+    "charts": [
+      "circos",
+      "heatmap",
+      "polar"
+    ],
+    "meaning": "表达量 −1 至 1，紫、灰、绿。取中央色条，ICC 转 sRGB。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "#000000",
+      "fill": "按表达量",
+      "background": "#FFFFFF",
+      "border": "#FFFFFF",
+      "highlight": null
+    }
+  },
+  {
+    "id": "47a",
+    "ref": 47,
+    "name": "细胞互作",
+    "type": "categorical",
+    "colors": [
+      "#0A9F9D",
+      "#F98400",
+      "#7294D4"
+    ],
+    "charts": [
+      "circos",
+      "network"
+    ],
+    "meaning": "Spinous、Basal、Supraspinous。箭头从青色区指向另两区。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "#0A9F9D 有向弦",
+      "fill": "扇区",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": "#0A9F9D 箭头"
+    }
+  },
+  {
+    "id": "48a",
+    "ref": 48,
+    "name": "互作节点",
+    "type": "categorical",
+    "colors": [
+      "#3F5275",
+      "#C94C42",
+      "#52AAB7",
+      "#32937C"
+    ],
+    "charts": [
+      "network"
+    ],
+    "meaning": "metabolita、mRNA、phospho-protein、protein，按图例顺序，ICC 转 sRGB。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "按类型",
+      "line": "见48b",
+      "fill": null,
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    }
+  },
+  {
+    "id": "48b",
+    "ref": 48,
+    "name": "正相关连线",
+    "type": "continuous",
+    "colors": [
+      "#E49BA1",
+      "#E4898F",
+      "#E47B7F",
+      "#E46C70",
+      "#E15D60",
+      "#DE4E52",
+      "#DD3F43",
+      "#DA3637",
+      "#D93030"
+    ],
+    "charts": [
+      "network"
+    ],
+    "meaning": "色条由浅到深，原图约0.5–0.9。未见负值编码，ICC 转 sRGB。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "相关系数",
+      "fill": null,
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    }
+  },
+  {
+    "id": "49a",
+    "ref": 49,
+    "name": "Spearman 矩阵",
+    "type": "diverging",
+    "colors": [
+      "#08366A",
+      "#2F75B4",
+      "#74B0D3",
+      "#C6DFEC",
+      "#F7F5F4",
+      "#FBCBB3",
+      "#E58266",
+      "#BB3033",
+      "#69001F"
+    ],
+    "charts": [
+      "corr",
+      "mantel",
+      "heatmap"
+    ],
+    "meaning": "下三角，色条由负到正为蓝、近白、红。格内相关系数和检验星号分开处理。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "另见49b",
+      "line": "另见49b",
+      "fill": "按相关系数",
+      "background": "#FFFFFF",
+      "border": "格间近无缝",
+      "highlight": "#000000 数字和星号"
+    }
+  },
+  {
+    "id": "49b",
+    "ref": 49,
+    "name": "Mantel 连线",
+    "type": "accent",
+    "colors": [
+      "#D95F02",
+      "#1B9E77",
+      "#CDCDCD"
+    ],
+    "charts": [
+      "mantel"
+    ],
+    "meaning": "原图 P < 0.01、0.01 至 <0.05、≥0.05。绝对值调线宽，负值虚线。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "#FF0000 蓝描边",
+      "line": "按 Mantel p",
+      "fill": null,
+      "background": "#FFFFFF",
+      "border": "#0000FF",
+      "highlight": "#D95F02"
+    }
+  },
+  {
+    "id": "50a",
+    "ref": 50,
+    "name": "分组相关矩阵",
+    "type": "diverging",
+    "colors": [
+      "#67001F",
+      "#BB2E33",
+      "#E58166",
+      "#FBCBB3",
+      "#F7F6F5",
+      "#C4DEEC",
+      "#71AED2",
+      "#2D73B3",
+      "#053061"
+    ],
+    "charts": [
+      "corr",
+      "heatmap"
+    ],
+    "meaning": "低至高为红、近白、蓝；原图色条范围不对称，白色不精确对应零。复用时按研究范围设定。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "方点",
+      "line": "黑格线",
+      "fill": "方点按系数",
+      "background": "#FFFFFF",
+      "border": "#000000",
+      "highlight": "#FFFFFF 星号"
+    }
+  },
+  {
+    "id": "50b",
+    "ref": 50,
+    "name": "分组轴标题",
+    "type": "categorical",
+    "colors": [
+      "#3CB2EC",
+      "#EDB749",
+      "#9C8D58",
+      "#146595",
+      "#524C31"
+    ],
+    "charts": [
+      "annotated",
+      "corr"
+    ],
+    "meaning": "上方 Biomass、Carbon flux 与左侧部分组名，后3色依次为原生生物谱系、真菌功能、原生生物营养组近似色。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": "随分组色",
+      "fill": null,
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": "标题与标签"
+    }
+  },
+  {
+    "id": "51a",
+    "ref": 51,
+    "name": "功能通路圆点",
+    "type": "categorical",
+    "colors": [
+      "#55BF93",
+      "#E9972A",
+      "#205FA7",
+      "#DD5AA3",
+      "#F9CC13",
+      "#91409A",
+      "#000000"
+    ],
+    "charts": [
+      "annotated",
+      "bubble"
+    ],
+    "meaning": "SCFA、SCFA_other、Aliphatic amines、Aromatic、npAA、Other、Energy-MGCs。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": "点大小分两档",
+      "line": "黑色树",
+      "fill": "按通路",
+      "background": "按51b",
+      "border": "浅灰网格",
+      "highlight": null
+    }
+  },
+  {
+    "id": "51b",
+    "ref": 51,
+    "name": "功能通路背景",
+    "type": "categorical",
+    "colors": [
+      "#DDF2E9",
+      "#FAEAD4",
+      "#D2DFED",
+      "#F8DEEC",
+      "#FDF4CF",
+      "#E9D8EA",
+      "#CCCCCC"
+    ],
+    "charts": [
+      "annotated"
+    ],
+    "meaning": "同51a顺序的整列背景。像素为合成后颜色。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "按通路",
+      "background": "列色带",
+      "border": null,
+      "highlight": null
+    }
+  },
+  {
+    "id": "51c",
+    "ref": 51,
+    "name": "总通路数",
+    "type": "categorical",
+    "colors": [
+      "#006533",
+      "#000000"
+    ],
+    "charts": [
+      "stacked",
+      "annotated"
+    ],
+    "meaning": "Primary metabolism、Energy-MGCs。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "左侧横向堆叠",
+      "background": "#FFFFFF",
+      "border": null,
+      "highlight": null
+    }
+  },
+  {
+    "id": "52a",
+    "ref": 52,
+    "name": "偏相关环带",
+    "type": "diverging",
+    "colors": [
+      "#4393C3",
+      "#85BCD8",
+      "#B4D6E7",
+      "#DBE9F1",
+      "#F6F6F6",
+      "#FBE2D3",
+      "#F9C3A9",
+      "#EF9A79",
+      "#D6604D"
+    ],
+    "charts": [
+      "polar",
+      "corr"
+    ],
+    "meaning": "从蓝到红，图中央色条约 −0.8 到 0.8。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "偏相关系数",
+      "background": "#FFFFFF",
+      "border": "#FFFFFF 常规 / #000000 局部",
+      "highlight": "#000000 框的判据未提供"
+    }
+  },
+  {
+    "id": "52b",
+    "ref": 52,
+    "name": "环外注释",
+    "type": "categorical",
+    "colors": [
+      "#E6A0C4",
+      "#C6CDF7",
+      "#D8A499",
+      "#7294D4"
+    ],
+    "charts": [
+      "polar",
+      "annotated"
+    ],
+    "meaning": "从12点顺时针 Origin、Transformation、Stability、Structure。",
+    "source": "pixel",
+    "alpha": null,
+    "roles": {
+      "point": null,
+      "line": null,
+      "fill": "外环",
+      "background": "#FFFFFF",
+      "border": "#FFFFFF",
+      "highlight": null
+    }
+  }
+]

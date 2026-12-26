@@ -1,0 +1,89 @@
+id	name	type	source	colors	charts
+01a	导读题签	accent	pixel	#DF5535 #FDE9DB	
+02a	第7章页眉	accent	pixel	#005C9C #C7E7F1 #CBCCCB #D6D8D6 #B4B5B4	
+03a	PCoA 与边际箱线	categorical	pixel	#98C1D0 #A68D70 #E48554	pcoa box scatter
+04a	生境 NMDS	categorical	pixel	#E16F69 #90943B #31AD7A #329DCB #9F6DA1	nmds scatter
+05a	PCA 双标图	categorical	pixel	#98C1D0 #A68D70 #E48554	pca scatter
+06a	生存阶梯线	categorical	pixel	#B77AA7 #3F78B1	survival line
+06b	生存置信带	accent	pixel	#F1E5EC #D9E4EF	survival
+07a	第8章页眉	accent	pixel	#005C9C #C7E7F1 #CBCCCB #D6D8D6 #B4B5B4	
+08a	双轴折线与误差	categorical	pixel	#6889B9 #2E6F51 #E57638	line error
+08b	灰底散点局部	categorical	pixel	#75C2C1 #F2B180 #A28AB5	scatter
+09a	分面散点	categorical	pixel	#57B14B #457FB5 #E26254	scatter
+09b	分面表达矩阵	diverging	pixel	#A05F5E #C27976 #D18F8D #DBA9A6 #DEC8C9 #BABAC9 #9698B8 #8081A3 #595A78	heatmap annotated
+09c	样本与基因注释	categorical	pixel	#6889B9 #7AC7DB #85A997 #82A4B8	annotated
+10a	线段注释矩阵	diverging	pixel	#61A1C9 #79ACCF #95BBD7 #B2CDDE #D0E1EA #FFFFFE #F7DDE1 #ECBAC7 #E29CB4 #DA81A2 #CC6491	annotated heatmap corr
+10b	嵌套分组线	categorical	pixel	#98C1D0 #3272A1 #A3CE89 #439C46 #EA8D8E #D52E31 #F2B174 #E57638 #B7A3C2	annotated
+11a	色块注释矩阵	diverging	pixel	#61A1C9 #7BADCF #95BBD7 #B2CDDE #D1E2EA #FFFFFE #F7DEE1 #ECB9C6 #E19BB3 #DA81A2 #CC6491	annotated heatmap corr
+11b	亚型色块	categorical	pixel	#98C1D0 #3272A1 #A3CE89 #439C46	annotated
+11c	处理色块	categorical	pixel	#EA8D8E #F2B174 #E57638 #B7A3C2	annotated
+12a	组织部位	categorical	pixel	#516656 #6E9480 #9DC0B1 #D4BBBD #B28B94 #8E696D #44506E #737C9E #B2BBD0 #B7BED6	annotated heatmap
+12b	性别注释	categorical	pixel	#D993B4 #B7BED6	annotated
+12c	病史注释	categorical	pixel	#FFFFFE #606160	annotated
+12d	病灶注释	categorical	pixel	#AEAFAE #606160 #FFFFFE	annotated
+12e	测序方式注释	categorical	pixel	#72ADB3 #C6D1CC #B7BED6	annotated
+13a	第9章页眉	accent	pixel	#005C9C #C7E7F1 #CBCCCB #D6D8D6 #B4B5B4	
+14a	论文排名变化	categorical	pixel	#FDB462 #228B22 #1F78B4 #4876FF #E31A1C #8B658B #00BFFF	bump line
+15a	企鹅标签与描线	categorical	pixel	#E89648 #6FA5AC #6584B5	scatter bubble histogram box density
+15b	企鹅半透点外观	accent	pixel	#F6D8B3 #C8DFDD #C5D0DF	scatter bubble histogram box density
+15c	企鹅边际填充	accent	pixel	#F0C38D #A9CBCC #A5B7D0	scatter bubble histogram box density
+16a	相关棒棒糖	continuous	pixel	#A73930 #BC5830 #CC712F #D88736 #DE9C39 #E3AE3C #928B3B #5F723B #91A584 #A6BCB8 #86A1AC #677592 #484D79	lollipop
+17a	三元气泡	categorical	pixel	#CB4A4F #539553 #4F83A3 #EFB37E #8F768F #627EB1 #3FBDDE #BF8DB3 #92918E #C9C5C2	ternary bubble
+18a	风险金字塔	categorical	pixel	#516656 #6E9480 #9DC0B1 #D4BBBD #B28B94 #8E696D #44506E #737C9E	pyramid stacked
+19a	丰度冲积节点	categorical	pixel	#FFFFFE #6889B9 #CD823E #789C84 #D993B4	alluvial stacked sankey
+19b	丰度冲积流带	accent	pixel	#FFFFFE #B4C5DB #E7C1A1 #BCCEC1 #EDCADA	alluvial sankey
+20a	聚类堆积	categorical	pixel	#2C211B #65482A #B18249 #D5A769 #E2C89F #A1C6CE #5C9CC4 #427095 #31537B #2F3A69 #444B8D #59639E	stacked
+20b	聚类树末梢	categorical	pixel	#6889B9 #299A83	stacked annotated
+21a	柱上观测点	categorical	pixel	#6889B9 #789C84 #D993B4	bar scatter error
+21b	叠点柱浅填充	accent	pixel	#B4C3DB #BCCEC1 #EDC9DA	bar
+22a	环形柱比较	categorical	pixel	#6584B5 #887891 #749982	radial_bar bar
+23a	南丁格尔扇区	categorical	code	#C6CDF4 #E6A0C4 #81A88D	rose radial_bar stacked
+24a	分面堆积面积	categorical	pixel	#A73930 #C15F30 #D17F34 #DE9D39 #CEA839 #67733B #92A888 #9BB2B4 #6F879C #484D7A	area stacked
+25a	实体与基准线	categorical	pixel	#D92E2B #37629F	line area
+25b	正负差值带	accent	pixel	#EF9B9A #9CCCC1	area line
+26a	配对箱线时间点	categorical	pixel	#DB4D43 #4FB6C3 #299A81	box line
+27a	分面小提琴内箱	categorical	pixel	#DB4D43 #41547B #EB907A #4FB6C3 #86C9B4 #299A81 #7985A0	violin box raincloud
+27b	分面小提琴外层	accent	pixel	#EC968F #8D98AF #F3BDB0 #9AD4DB #B7DED1 #88C3B2 #AFB6C5	violin raincloud
+28a	基础桑基左列	categorical	pixel	#CB7B34 #BE8136 #2FA1CB #31B3A4 #789E41 #40AB48 #31A8BF #30AE81 #E16F69 #62A443 #9C8F39 #8C963C #38AD6D #38AB56 #30B091 #AE8937 #D67453 #31AFB4	sankey
+28b	基础桑基右列	categorical	pixel	#9D6EA2 #8679AB #3896C6 #4F8ABC #E36395 #7482B3 #BB679B #E16F69 #AC6A9E #9174A6 #CF649A #38AB56 #30AE81 #E3687F	sankey
+28c	渐变桑基节点	categorical	pixel	#3FAF73 #A397BD #5081B5 #E8AF87 #AFB0AE #E9D964	sankey
+28d	基础桑基流带	accent	pixel	#EFD3B2 #EBD5B2 #B0DDE4 #B0DBD4 #D2DDB2 #B6D9AF #B1DCDF #B2DACA #F7D0C9 #C8E1B3 #E0DAB2 #DADCB2 #B2D9C5 #B1D8BD #B2DBCE #E7DBB7 #F8E2D8 #C8E7E5	sankey
+28e	Marine 流带	continuous	pixel	#DDEFE5 #DDE7EF #DAD1DF	sankey
+28f	Freshwater 流带	continuous	pixel	#DAEEE4 #C6E2E8 #AFCADF	sankey
+28g	Soil 流带	continuous	pixel	#DFF0E4 #EBECDA #F6DCC8	sankey
+28h	RefSeq 流带	continuous	pixel	#DCEEE3 #C8E2D3 #B1B6B3	sankey
+28i	Human 流带	continuous	pixel	#DFF0E1 #E9F0D0 #F3EEB7	sankey
+29a	相关气泡矩阵	diverging	pixel	#302036 #66326F #856894 #AB94B7 #D6C3D4 #FFFFFC #CBE2C3 #92CA97 #5AA064 #386D3E #1C3A25	corr bubble heatmap
+30a	矩形树状图	categorical	pixel	#B05B61 #41709E #D7A554 #52A198 #979898	treemap
+31a	圆内 Voronoi	categorical	pixel	#FAD578 #86A5C9 #989EA1 #CFB397 #EB8D76 #D5E3B0 #5D93BE #E87E6E #708962 #8BD2E8 #514350 #526F69 #C55659 #966057 #62A9A0	voronoi
+32a	基因集马赛克	categorical	pixel	#DB4D43 #4FB6C3 #299A81 #41547B	mosaic stacked bar
+33a	旭日内环	categorical	pixel	#D9302F #5377A2 #30937E	sunburst
+33b	旭日外环	accent	pixel	#E26264 #89A4BF #60B7A4	sunburst
+34a	第10章页眉	accent	pixel	#005C9C #C7E7F1 #CBCCCB #D6D8D6 #B4B5B4	
+35a	通路与误差点	categorical	pixel	#447FDD #EB7D3C #924099 #EABE9A #1BBD1B	error box scatter
+36a	误差点图前处理	categorical	pixel	#447FDD #EB7D3C #924099 #EABE9A #1BBD1B	error
+37a	效应方向	accent	pixel	#0073C2 #EE0000 #F2F2F2	volcano multi_volcano
+38a	原文十八组	categorical	code	#3B9AB2 #78B7C5 #EBCC2A #E1AF00 #F21A00 #C51B7D #7F3B0899 #FEC44F #FDB863 #B2ABD2 #FEE0B6 #ABDDA4 #66C2A5 #FC8D62 #8DA0CB #E78AC3 #A6D854 #FFD92F	multi_volcano bar scatter raincloud line
+38b	纵向灰块与中带边线	accent	code	#F2F2F2 #000000	multi_volcano
+39a	染色体交替色	categorical	pixel	#B395BD #EA8379 #7DAEE0	manhattan
+39b	关联阈值	accent	pixel	#FF0000 #0000FF	manhattan
+40a	个体响应区间	categorical	pixel	#318F49 #82C45F #B7E4F9 #87CEEB #BEBEBE	swimmer
+41a	重要度条形	categorical	pixel	#A6CEE3 #438EC0 #C3AAD2	bar area
+41b	分行面积	categorical	pixel	#A6CEE3 #438EC0 #63A8A0 #98D277 #3BA432 #B89B74 #F16667 #E62F27 #F9A963 #FE982C #ED8F47 #C3AAD2 #7D54A5 #B9A499 #EAD27A #B15928	area line
+42a	集合交集成图	accent	pixel	#2A83A2 #FD6467 #3B7960	upset
+43a	集合交集源码	accent	code	#2A83A2 #FD6467 #3B7960	upset
+44a	处理时间分组	categorical	pixel	#56B4E9 #009E73 #F0E442 #0072B2	bar error stacked
+45a	融合连线	categorical	pixel	#276E5C #923E43	circos
+46a	环形表达量	diverging	pixel	#2F1F34 #64446C #91769E #A292A6 #ADAEAE #94B197 #76B47F #528055 #22432A	circos heatmap polar
+47a	细胞互作	categorical	pixel	#0A9F9D #F98400 #7294D4	circos network
+48a	互作节点	categorical	pixel	#3F5275 #C94C42 #52AAB7 #32937C	network
+48b	正相关连线	continuous	pixel	#E49BA1 #E4898F #E47B7F #E46C70 #E15D60 #DE4E52 #DD3F43 #DA3637 #D93030	network
+49a	Spearman 矩阵	diverging	pixel	#08366A #2F75B4 #74B0D3 #C6DFEC #F7F5F4 #FBCBB3 #E58266 #BB3033 #69001F	corr mantel heatmap
+49b	Mantel 连线	accent	pixel	#D95F02 #1B9E77 #CDCDCD	mantel
+50a	分组相关矩阵	diverging	pixel	#67001F #BB2E33 #E58166 #FBCBB3 #F7F6F5 #C4DEEC #71AED2 #2D73B3 #053061	corr heatmap
+50b	分组轴标题	categorical	pixel	#3CB2EC #EDB749 #9C8D58 #146595 #524C31	annotated corr
+51a	功能通路圆点	categorical	pixel	#55BF93 #E9972A #205FA7 #DD5AA3 #F9CC13 #91409A #000000	annotated bubble
+51b	功能通路背景	categorical	pixel	#DDF2E9 #FAEAD4 #D2DFED #F8DEEC #FDF4CF #E9D8EA #CCCCCC	annotated
+51c	总通路数	categorical	pixel	#006533 #000000	stacked annotated
+52a	偏相关环带	diverging	pixel	#4393C3 #85BCD8 #B4D6E7 #DBE9F1 #F6F6F6 #FBE2D3 #F9C3A9 #EF9A79 #D6604D	polar corr
+52b	环外注释	categorical	pixel	#E6A0C4 #C6CDF7 #D8A499 #7294D4	polar annotated

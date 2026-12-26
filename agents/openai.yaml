@@ -1,0 +1,4 @@
+interface:
+  display_name: "KY Draw 科研绘图"
+  short_description: "从研究数据选择图型，按原图配色绘制论文图并导出可复现的 R 代码"
+  default_prompt: "请用 $ky-draw 分析我的数据，选择合适的图型，绘制并检查论文图，导出高清图片和独立 R 代码。"
